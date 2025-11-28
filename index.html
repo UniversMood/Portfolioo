@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dar - Développeur Full Stack</title>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@200;400;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="cursor-dot" id="cursor"></div>
+    
+    <nav>
+        <ul>
+            <li><a href="#home">&lt;accueil/&gt;</a></li>
+            <li><a href="#projects">&lt;projets/&gt;</a></li>
+            <li><a href="#skills">&lt;compétences/&gt;</a></li>
+            <li><a href="#contact">&lt;contact/&gt;</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="geometric-bg">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="glitch-text">Darolle</h1>
+            <p class="hero-subtitle">DÉVELOPPEUSE FULL STACK</p>
+            <p class="hero-description">
+                Concepteur Développeur d'Applications passionné par le code créatif. 
+                Je transforme des idées complexes en expériences numériques élégantes et performantes.
+            </p>
+            <div class="terminal">
+                <div class="terminal-header">
+                    <div class="terminal-btn red"></div>
+                    <div class="terminal-btn yellow"></div>
+                    <div class="terminal-btn green"></div>
+                </div>
+                <div class="terminal-content">
+                    <p class="typing-effect">$ git commit -m "Building the future, one line at a time"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Projets</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3 class="project-title">Murim Mania</h3>
+                <p>Blog dédié aux arts martiaux asiatiques avec système d'authentification complet et gestion de contenu dynamique.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Symfony</span>
+                    <span class="tech-tag">Doctrine</span>
+                    <span class="tech-tag">Twig</span>
+                    <span class="tech-tag">MySQL</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <h3 class="project-title">My Bank</h3>
+                <p>une application web permettant à des particuliers de gérer leurs dépenses..</p>
+                <div class="project-tech">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Symfony API</span>
+                    <span class="tech-tag">Docker</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <h3 class="project-title">Code Wallet</h3>
+                <p>Application desktop Electron pour gérer et organiser des snippets de code avec interface intuitive.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">Electron</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Node.js</span>
+                </div>
+            </div>
+            <div class="project-card">
+                <h3 class="project-title">Manga Blog</h3>
+                <p>Exploration de l'impact culturel du manga avec système de commentaires et partage social.</p>
+                <div class="project-tech">
+                    <span class="tech-tag">PHP</span>
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">CSS3</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Compétences</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <ul class="skill-list">
+                    <li>React & TypeScript</li>
+                    <li>JavaScript ES6+</li>
+                    <li>HTML5 & CSS3</li>
+                    <li>Tailwind CSS</li>
+                    <li>Responsive Design</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Backend</h3>
+                <ul class="skill-list">
+                    <li>Symfony Framework</li>
+                    <li>PHP 8+</li>
+                    <li>Node.js</li>
+                    <li>API REST</li>
+                    <li>Doctrine ORM</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Database & Tools</h3>
+                <ul class="skill-list">
+                    <li>MySQL </li>
+                    <li>Docker</li>
+                    <li>Git & GitHub</li>
+                    <li>CI/CD Pipelines</li>
+                    <li>UML & MoSCoW</li>
+                </ul>
+            </div>
+            <div class="skill-category">
+                <h3>Méthodologies</h3>
+                <ul class="skill-list">
+                    <li>Agile / Scrum</li>
+                    <li>Test Driven Development</li>
+                    <li>Clean Architecture</li>
+                    <li>Design Patterns</li>
+                    <li>User Stories</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p class="contact-description">
+            Prêt à collaborer sur votre prochain projet ? N'hésitez pas à me contacter pour discuter de vos idées.
+        </p>
+        <div class="contact-links">
+            <a href="mailto:darolle91@gmail.com" class="contact-link">Email</a>
+            <a href="https://github.com/UniversMood" class="contact-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/darolle-guizot-735961252/" class="contact-link">LinkedIn</a>
+        </div>
+    </section>
+
+    <script>
+        // Custom cursor
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Hover effects for interactive elements
+        const interactiveElements = document.querySelectorAll('a, button, .project-card');
+        interactiveElements.forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursor.style.transform = 'scale(2)';
+            });
+            el.addEventListener('mouseleave', () => {
+                cursor.style.transform = 'scale(1)';
+            });
+        });
+
+        // Smooth reveal on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Apply to all project cards and skill categories
+        document.querySelectorAll('.project-card, .skill-category').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(20px)';
+            el.style.transition = 'all 0.6s ease';
+            observer.observe(el);
+        });
+
+        // Terminal typing effect enhancement
+        const terminalContent = document.querySelector('.terminal-content p');
+        const text = terminalContent.textContent;
+        terminalContent.textContent = '';
+        let i = 0;
+        
+        function typeWriter() {
+            if (i < text.length) {
+                terminalContent.textContent += text.charAt(i);
+                i++;
+                setTimeout(typeWriter, 50);
+            }
+        }
+        
+        // Start typing when terminal is in view
+        const terminalObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    typeWriter();
+                    terminalObserver.unobserve(entry.target);
+                }
+            });
+        });
+        
+        terminalObserver.observe(document.querySelector('.terminal'));
+
+        // Parallax effect for geometric shapes
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const shapes = document.querySelectorAll('.shape');
+            
+            shapes.forEach((shape, index) => {
+                const speed = (index + 1) * 0.5;
+                shape.style.transform = `translateY(${scrolled * speed * 0.1}px) rotate(${scrolled * 0.1}deg)`;
+            });
+        });
+    </script>
+</body>
+</html>
